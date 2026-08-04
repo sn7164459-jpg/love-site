@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>для тебе сонце❤️</title>
+
+<style>
+body{
+    margin:0;
+    overflow:hidden;
+    background:linear-gradient(135deg,#ff9ecf,#ff6fae);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    font-family:Arial,sans-serif;
+}
+
+.box{
+    background:rgba(255,255,255,.2);
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    color:white;
+    z-index:10;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+#msg{
+    margin-top:20px;
+    font-size:28px;
+}
+
+@keyframes fall{
+    from{
+        transform:translateY(-100px);
+    }
+    to{
+        transform:translateY(110vh);
+    }
+}
+
+.heart{
+    position:fixed;
+    top:-50px;
+    color:white;
+    animation:fall linear infinite;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+<h1>❤️ для моєї найкоханішої Крісті ❤️</h1>
+
+<p>я дуже сильно тебе люблю ❤️</p>
+
+<button onclick="love()">Натисни ❤️</button>
+
+<h2 id="msg"></h2>
+</div>
+
+<script>
+function love(){
+document.getElementById("msg").innerHTML="з любовю твій сірьожка ❤️";
+}
+
+for(let i=0;i<50;i++){
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="❤";
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(15+Math.random()*30)+"px";
+heart.style.animationDuration=(3+Math.random()*5)+"s";
+document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
